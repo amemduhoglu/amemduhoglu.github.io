@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-10-01",
+    "fetched_at": "2026-11-01",
     "scholar_id": "EWXdpogAAAAJ",
     "name": "Abdulkadir Memduhoğlu",
-    "h_index": 15,
-    "i10_index": 23,
-    "citations_total": 569
+    "h_index": 16,
+    "i10_index": 24,
+    "citations_total": 581
   },
   "publications": [
     {
@@ -13,7 +13,7 @@
       "authors": "Abdulkadir Memduhoglu and Nir Fulman and Nizar Polat and Tacettin Atas",
       "venue": "Expert Systems with Applications",
       "year": "2026",
-      "citations": 16,
+      "citations": 20,
       "url": "https://www.sciencedirect.com/science/article/pii/S0957417425037868",
       "doi": "",
       "type": "journal",
@@ -71,7 +71,7 @@
       "authors": "Nir Fulman and Abdulkadir Memduhoğlu and Alexander Zipf",
       "venue": "Transportation Research Part A: Policy and Practice",
       "year": "2025",
-      "citations": 16,
+      "citations": 17,
       "url": "https://www.sciencedirect.com/science/article/pii/S0965856425001703",
       "doi": "",
       "type": "journal",
@@ -83,7 +83,7 @@
       "authors": "Abdulkadir Memduhoğlu",
       "venue": "ISPRS International Journal of Geo-Information",
       "year": "2025",
-      "citations": 15,
+      "citations": 16,
       "url": "https://www.mdpi.com/2220-9964/14/1/35",
       "doi": "",
       "type": "journal",
@@ -95,7 +95,7 @@
       "authors": "Nizar Polat and Abdulkadir Memduhoğlu",
       "venue": "Applied Sciences",
       "year": "2025",
-      "citations": 9,
+      "citations": 10,
       "url": "https://www.mdpi.com/2076-3417/15/7/3448",
       "doi": "",
       "type": "journal",
@@ -143,7 +143,7 @@
       "authors": "Abdulkadir Memduhoğlu and Nir Fulman and Alexander Zipf",
       "venue": "Earth Science Informatics",
       "year": "2024",
-      "citations": 31,
+      "citations": 33,
       "url": "https://link.springer.com/article/10.1007/s12145-024-01463-8",
       "doi": "",
       "type": "journal",
@@ -297,7 +297,7 @@
       "authors": "KAYA Yunus and Nizar Polat and Halil İbrahim Şenol and Abdulkadir Memduhoğlu and Mustafa Ulukavak",
       "venue": "Türkiye Fotogrametri Dergisi",
       "year": "2021",
-      "citations": 32,
+      "citations": 33,
       "url": "https://dergipark.org.tr/en/pub/tufod/article/899089",
       "doi": "",
       "type": "journal"
@@ -317,7 +317,7 @@
       "authors": "Nizar POLAT and Seçil ÇOKOĞULLU and Abdulkadir MEMDUHOĞLU and Mustafa ULUKAVAK and Halil İbrahim ŞENOL and ORAL Muharrem and Mahmut KARAÇİZMELİ and Özgür MARANGOZ",
       "venue": "TÜBA-AR Türkiye Bilimler Akademisi Arkeoloji Dergisi",
       "year": "2021",
-      "citations": 17,
+      "citations": 18,
       "url": "https://dergipark.org.tr/en/pub/tubaar/article/889810?issue_id=64893",
       "doi": "",
       "type": "journal"
@@ -347,7 +347,7 @@
       "authors": "Halil İbrahim Şenol and Abdulkadir MEMDUHOGLU and Mustafa Ulukavak",
       "venue": "Dicle Üniversitesi Mühendislik Fakültesi Mühendislik Dergisi",
       "year": "2020",
-      "citations": 40,
+      "citations": 41,
       "url": "https://dergipark.org.tr/en/pub/dumf/article/801662",
       "doi": "",
       "type": "journal"
